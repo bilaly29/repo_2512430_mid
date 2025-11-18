@@ -1,0 +1,44 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.topheader {
+    background-color: lightpink;
+    border-radius: 10px;
+    padding: 5px;
+    font-size: large;
+
+
+}
+
+table {
+    border: 2px solid black;
+    padding: 2px;
+    text-align: center;
+}
+
+th,td {
+    border: 2px solid black;
+    padding: 2px;
+    text-align: center;
+    margin: 2px;
+    
+}
+
+.color {
+    background-color: lightpink;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+:any-link {
+    color: red;
+    
+}
+
+footer {
+    text-align: center;
+    color: gray;
+}
+
